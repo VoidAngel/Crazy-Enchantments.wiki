@@ -1,5 +1,11 @@
 #List of all enchantments.
 
+## Global:
+Enchantments|Description
+---|---
+Ethereal|Unbreakable
+Soulbound|Item stays with you on death
+
 ## Helmets:
 Enchantments|Description
 ---|---
@@ -55,6 +61,7 @@ Infestation|Spawns in 3 silverfish and 3 endermites (+3 of each for every level)
 ## Bow:
 Enchantments|Description
 ---|---
+Vortex|When you kill a mob the drops will automatically go into your inventory.
 Piercing|Has a chance to deal double damage.
 Doctor|Has a chance to heal a player when hit.
 Boom|Has a chance to spawn TnT where the arrow lands.
@@ -67,6 +74,7 @@ Pull|Has a chance to send the player you hit flying at you.
 ## Swords:
 Enchantments|Description
 ---|---
+Vortex|When you kill a mob the drops will automatically go into your inventory.
 Vampire|Has a chance to heal you by one heart when attacking.
 Life-Steal|Has a chance to steal your enemies's health.
 Double-Damage|Has a chance to deal double damage.
@@ -103,7 +111,7 @@ Decapitation|Has a chance to drop the players head on death.
 ## Tools:
 Enchantments|Description
 ---|---
-Telepathy|When you break a block it will automatically go into your inventory.
+Vortex|When you break a block it will automatically go into your inventory.
 Haste|When placed in your hand it will give you haste.
 Oxygenate|When placed in your hand it will let you breath under water.
 
