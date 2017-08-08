@@ -21,7 +21,7 @@ Springs|Gives the player a small jump boost.
 Anti-Gravity|Gives the player a bigger jump boost.
 Gears|Gives the player a speed boost.
 Rocket|When the player is low on HP there is a chance they will fly backwards to escape battle.
- **Wings|Allows players to fly in faction land or in specified regions.
+ **Wings|Allows players to fly in their own land.
 
 ## Armor:
 Enchantments|Description
@@ -45,7 +45,7 @@ Drunk|Gives you strength, mining fatigue, and slowness.
 Voodoo|Has a chance to give your attacker weakness.
 Recover|After killing a player you gain regeneration and absorption hearts.
 Cactus|Has a chance to damage the player that damaged you.
-*Angel|Gives nearby faction members regeneration.
+*Angel|Gives nearby allies regeneration.
 StormCaller|Has a chance to strike the player attacking you.
 *Leadership|When faction members a near it makes you do more damage.
 Blizzard|Gives nearby enemies slowness until they are away from you.
@@ -53,7 +53,7 @@ Intimidate|Gives all nearby players on weakness until they are away from you.
 SandStorm|Gives nearby players blindness for 10 seconds, 1/38 chance, and a 30 second cool down time (-5sec per level).
 AcidRain|Gives nearby players poison II for 4 seconds, 1/45 chance, and a 30 second cool down time (-5sec per level).
 Radiant|Sets all nearby players on fire until they are away from you, 5 Seconds 1/25 chance with a 15 second cool down (-5sec per level).
-Tamer|Spawns in a wolf (+1 for every level) that fight with you for one minute. Has a cool down of two minutes.
+Tamer|Spawns in a wolf (+1 for every level) that fight with you for one minute when your health is 6 points or less. Has a cool down of two minutes.
 Guards|Spawns in an iron golem (+1 for every level) that will fight for you for one minute. Has a cool down of two minutes.
 Necromancer|Spawns in 2 zombie (+2 for every level) that fight with you for one minute. Has a cool down of two minutes.
 Infestation|Spawns in 3 silverfish and 3 endermites (+3 of each for every level) that fight with you for one minute. Has a cool down of two minutes.
